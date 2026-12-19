@@ -1,4 +1,4 @@
-About 35,000 power plants in 167 countries and territories, with location, fuel, capacity and generation, as of around 2019. Coal plants are 7% of the plants but 34% of the capacity; solar farms are 31% of the plants but 3% of the capacity. The World Resources Institute's Global Power Plant Database, version 1.3.0.
+Coal plants are 7% of the world's power plants but 34% of their capacity; solar farms are 31% of the plants but 3% of the capacity. About 35,000 power plants in 167 countries and territories, with location, fuel, capacity and generation, as of around 2019. The World Resources Institute's Global Power Plant Database, version 1.3.0.
 
 This is a frozen snapshot of the final release: WRI stopped updating the database in early 2022 (see Upkeep).
 
