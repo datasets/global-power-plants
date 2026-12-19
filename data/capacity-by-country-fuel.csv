@@ -1,0 +1,699 @@
+country_code,country,primary_fuel,plants,capacity_mw
+AFG,Afghanistan,Gas,1,42.0
+AFG,Afghanistan,Hydro,6,238.55
+AFG,Afghanistan,Solar,2,20.0
+AGO,Angola,Gas,3,163.68
+AGO,Angola,Hydro,5,770.6
+AGO,Angola,Oil,6,136.9
+ALB,Albania,Hydro,7,1431.0
+ALB,Albania,Other,1,98.0
+ARE,United Arab Emirates,Gas,24,29487.0
+ARE,United Arab Emirates,Solar,6,840.0
+ARG,Argentina,Coal,9,4857.4
+ARG,Argentina,Gas,57,13041.84
+ARG,Argentina,Hydro,50,9999.71
+ARG,Argentina,Nuclear,3,1763.0
+ARG,Argentina,Oil,96,1199.289
+ARG,Argentina,Other,2,1324.46
+ARG,Argentina,Solar,7,515.7
+ARG,Argentina,Wind,12,211.68
+ARM,Armenia,Gas,3,1931.0
+ARM,Armenia,Hydro,4,965.0
+ARM,Armenia,Nuclear,1,375.0
+ATA,Antarctica,Oil,1,6.6
+ATA,Antarctica,Wind,1,1.0
+AUS,Australia,Biomass,25,589.5
+AUS,Australia,Coal,28,25543.0
+AUS,Australia,Gas,134,20011.72
+AUS,Australia,Hydro,73,8521.3
+AUS,Australia,Oil,42,1099.57
+AUS,Australia,Solar,69,4159.67
+AUS,Australia,Waste,50,188.626
+AUS,Australia,Wind,65,5738.63
+AUT,Austria,Gas,3,2067.0
+AUT,Austria,Hydro,96,9072.1
+AUT,Austria,Wind,4,88.0
+AZE,Azerbaijan,Gas,8,2390.0
+AZE,Azerbaijan,Hydro,5,974.0
+AZE,Azerbaijan,Oil,1,2400.0
+BDI,Burundi,Hydro,3,49.57
+BDI,Burundi,Solar,1,7.6
+BEL,Belgium,Biomass,2,363.0
+BEL,Belgium,Coal,1,470.0
+BEL,Belgium,Gas,20,3855.8
+BEL,Belgium,Hydro,11,1393.3
+BEL,Belgium,Nuclear,3,5925.8
+BEL,Belgium,Oil,9,182.0
+BEL,Belgium,Solar,3,116.2
+BEL,Belgium,Waste,8,223.4
+BEL,Belgium,Wind,12,875.3
+BEN,Benin,Gas,1,40.5
+BEN,Benin,Oil,1,20.0
+BFA,Burkina Faso,Hydro,2,30.0
+BFA,Burkina Faso,Oil,3,146.406
+BFA,Burkina Faso,Solar,2,52.9
+BGD,Bangladesh,Coal,1,250.0
+BGD,Bangladesh,Gas,27,8767.0
+BGD,Bangladesh,Hydro,1,230.0
+BGD,Bangladesh,Oil,26,2560.0
+BGD,Bangladesh,Solar,2,33.0
+BGR,Bulgaria,Coal,11,4859.0
+BGR,Bulgaria,Hydro,7,1958.0
+BGR,Bulgaria,Nuclear,1,2000.0
+BGR,Bulgaria,Solar,23,279.2
+BGR,Bulgaria,Wind,1,156.0
+BHR,Bahrain,Gas,6,7574.0
+BHR,Bahrain,Oil,1,7.3
+BHR,Bahrain,Solar,1,5.0
+BIH,Bosnia and Herzegovina,Coal,4,1780.0
+BIH,Bosnia and Herzegovina,Hydro,16,2205.5
+BLR,Belarus,Gas,17,8302.0
+BLR,Belarus,Solar,7,232.9
+BOL,Bolivia,Gas,9,1053.42
+BOL,Bolivia,Hydro,14,449.1
+BOL,Bolivia,Solar,3,60.6
+BRA,Brazil,Biomass,444,12843.815
+BRA,Brazil,Coal,19,2792.881
+BRA,Brazil,Gas,118,11286.004
+BRA,Brazil,Hydro,701,98039.384
+BRA,Brazil,Nuclear,2,1990.0
+BRA,Brazil,Oil,627,8281.471
+BRA,Brazil,Other,1,147.3
+BRA,Brazil,Solar,24,1807.369
+BRA,Brazil,Waste,12,106.094
+BRA,Brazil,Wind,412,10294.954
+BRN,Brunei Darussalam,Gas,4,586.0
+BTN,Bhutan,Hydro,5,1482.2
+BWA,Botswana,Coal,2,746.0
+CAF,Central African Republic,Hydro,1,19.3
+CAF,Central African Republic,Oil,1,14.364
+CAN,Canada,Biomass,111,2741.9
+CAN,Canada,Coal,15,9772.0
+CAN,Canada,Gas,75,19786.4
+CAN,Canada,Hydro,556,80683.0
+CAN,Canada,Nuclear,6,14254.0
+CAN,Canada,Oil,9,2344.0
+CAN,Canada,Other,2,17.0
+CAN,Canada,Solar,143,1826.6
+CAN,Canada,Wave and Tidal,1,20.0
+CAN,Canada,Wind,241,12133.8
+CHE,Switzerland,Hydro,162,9667.8
+CHE,Switzerland,Nuclear,4,3430.0
+CHE,Switzerland,Solar,2,20.2
+CHL,Chile,Biomass,22,383.9
+CHL,Chile,Coal,14,4839.269
+CHL,Chile,Gas,11,2998.108
+CHL,Chile,Hydro,99,6410.0
+CHL,Chile,Oil,73,2930.825
+CHL,Chile,Petcoke,1,62.977
+CHL,Chile,Solar,77,3953.75
+CHL,Chile,Wind,18,896.82
+CHN,China,Coal,946,955718.0
+CHN,China,Gas,170,59774.5
+CHN,China,Geothermal,2,26.1
+CHN,China,Hydro,947,259025.6
+CHN,China,Nuclear,12,33402.0
+CHN,China,Oil,5,1329.0
+CHN,China,Solar,1318,54801.82
+CHN,China,Wind,835,50990.36
+CIV,Cote DIvoire,Gas,3,604.0
+CIV,Cote DIvoire,Hydro,5,599.0
+CMR,Cameroon,Gas,1,200.0
+CMR,Cameroon,Hydro,3,630.2
+CMR,Cameroon,Oil,4,51.38
+COD,Democratic Republic of the Congo,Gas,1,25.0
+COD,Democratic Republic of the Congo,Hydro,13,3018.8
+COD,Democratic Republic of the Congo,Oil,1,13.24
+COG,Congo,Gas,2,336.0
+COG,Congo,Hydro,4,219.0
+COG,Congo,Oil,2,70.9
+COL,Colombia,Coal,5,1393.0
+COL,Colombia,Gas,5,2553.0
+COL,Colombia,Hydro,12,6694.0
+COL,Colombia,Oil,1,188.0
+COL,Colombia,Solar,2,96.0
+CPV,Cape Verde,Oil,3,87.805
+CPV,Cape Verde,Solar,1,5.0
+CRI,Costa Rica,Geothermal,5,198.95
+CRI,Costa Rica,Hydro,18,1298.0
+CRI,Costa Rica,Oil,3,466.45
+CRI,Costa Rica,Solar,1,5.0
+CUB,Cuba,Gas,2,411.0
+CUB,Cuba,Oil,9,3366.6
+CUB,Cuba,Solar,2,9.0
+CUB,Cuba,Wind,1,10.2
+CYP,Cyprus,Gas,1,868.0
+CYP,Cyprus,Oil,2,600.0
+CZE,Czech Republic,Coal,22,8363.0
+CZE,Czech Republic,Gas,3,1320.0
+CZE,Czech Republic,Hydro,8,1827.0
+CZE,Czech Republic,Nuclear,2,4173.0
+CZE,Czech Republic,Solar,427,1188.7
+DEU,Germany,Biomass,53,1655.3
+DEU,Germany,Coal,96,47772.9
+DEU,Germany,Gas,180,24430.25
+DEU,Germany,Hydro,112,9984.1
+DEU,Germany,Nuclear,7,11171.0
+DEU,Germany,Oil,24,2851.2
+DEU,Germany,Other,11,756.9
+DEU,Germany,Solar,735,6770.563
+DEU,Germany,Waste,66,1588.8
+DEU,Germany,Wind,25,5059.362
+DJI,Djibouti,Oil,1,107.332
+DNK,Denmark,Biomass,1,88.0
+DNK,Denmark,Coal,10,5089.0
+DNK,Denmark,Gas,3,571.0
+DNK,Denmark,Geothermal,1,14.0
+DNK,Denmark,Oil,1,664.0
+DNK,Denmark,Solar,12,251.1
+DNK,Denmark,Wind,19,1408.1
+DOM,Dominican Republic,Coal,2,305.0
+DOM,Dominican Republic,Gas,1,319.0
+DOM,Dominican Republic,Hydro,3,227.09
+DOM,Dominican Republic,Oil,5,842.0
+DOM,Dominican Republic,Solar,3,113.0
+DOM,Dominican Republic,Wind,1,52.0
+DZA,Algeria,Gas,31,15179.0
+DZA,Algeria,Hydro,1,24.0
+DZA,Algeria,Solar,27,670.8
+ECU,Ecuador,Gas,4,473.3
+ECU,Ecuador,Hydro,10,3254.32
+ECU,Ecuador,Oil,6,467.86
+ECU,Ecuador,Solar,2,50.0
+EGY,Egypt,Gas,33,29077.0
+EGY,Egypt,Hydro,4,2800.0
+EGY,Egypt,Oil,5,1000.0
+EGY,Egypt,Solar,19,759.5
+EGY,Egypt,Wind,1,547.0
+ERI,Eritrea,Oil,2,133.19
+ESH,Western Sahara,Oil,1,23.4
+ESP,Spain,Biomass,1,20.0
+ESP,Spain,Coal,15,8783.31
+ESP,Spain,Gas,58,26159.144
+ESP,Spain,Hydro,124,15659.136
+ESP,Spain,Nuclear,5,7120.06
+ESP,Spain,Oil,26,4666.671
+ESP,Spain,Solar,243,4901.313
+ESP,Spain,Waste,15,388.054
+ESP,Spain,Wind,342,11337.38
+EST,Estonia,Gas,2,423.0
+EST,Estonia,Oil,2,1841.0
+EST,Estonia,Wind,13,277.9
+ETH,Ethiopia,Geothermal,1,7.3
+ETH,Ethiopia,Hydro,11,3812.6
+ETH,Ethiopia,Wind,1,204.0
+FIN,Finland,Biomass,39,2180.44
+FIN,Finland,Coal,5,1340.0
+FIN,Finland,Gas,17,1924.1
+FIN,Finland,Hydro,95,2382.32
+FIN,Finland,Nuclear,2,2752.0
+FIN,Finland,Oil,11,858.8
+FIN,Finland,Other,4,282.5
+FIN,Finland,Wind,12,76.6
+FJI,Fiji,Biomass,3,24.3
+FJI,Fiji,Hydro,4,209.0
+FJI,Fiji,Oil,4,73.98
+FJI,Fiji,Wind,1,10.1
+FRA,France,Biomass,148,792.6
+FRA,France,Coal,5,3575.0
+FRA,France,Gas,9,5007.0
+FRA,France,Geothermal,1,4.5
+FRA,France,Hydro,429,19505.78
+FRA,France,Nuclear,19,63130.0
+FRA,France,Oil,5,4388.0
+FRA,France,Solar,817,4910.417
+FRA,France,Wave and Tidal,1,240.0
+FRA,France,Wind,721,9062.632
+GAB,Gabon,Gas,2,145.3
+GAB,Gabon,Hydro,3,286.0
+GAB,Gabon,Oil,1,15.51
+GBR,United Kingdom,Biomass,226,1583.7
+GBR,United Kingdom,Coal,8,12296.0
+GBR,United Kingdom,Cogeneration,7,3006.0
+GBR,United Kingdom,Gas,55,29916.3
+GBR,United Kingdom,Hydro,119,6364.905
+GBR,United Kingdom,Nuclear,8,8918.0
+GBR,United Kingdom,Oil,11,372.4
+GBR,United Kingdom,Solar,1170,8674.998
+GBR,United Kingdom,Storage,31,896.7
+GBR,United Kingdom,Waste,329,1885.6
+GBR,United Kingdom,Wave and Tidal,7,38.2
+GBR,United Kingdom,Wind,780,23202.482
+GEO,Georgia,Gas,3,1250.0
+GEO,Georgia,Hydro,16,2581.4
+GHA,Ghana,Gas,2,490.0
+GHA,Ghana,Hydro,3,1598.0
+GHA,Ghana,Solar,1,20.0
+GIN,Guinea,Hydro,6,418.32
+GIN,Guinea,Oil,3,92.1
+GMB,Gambia,Oil,2,70.4
+GNB,Guinea-Bissau,Oil,1,18.237
+GNQ,Equatorial Guinea,Gas,2,30.5
+GNQ,Equatorial Guinea,Hydro,1,120.0
+GRC,Greece,Coal,6,4995.0
+GRC,Greece,Gas,12,5205.0
+GRC,Greece,Hydro,18,3501.0
+GRC,Greece,Oil,3,501.0
+GRC,Greece,Solar,38,217.7
+GRC,Greece,Waste,1,24.0
+GRC,Greece,Wind,12,214.95
+GTM,Guatemala,Biomass,13,880.1
+GTM,Guatemala,Coal,5,572.2
+GTM,Guatemala,Geothermal,2,53.8
+GTM,Guatemala,Hydro,30,1007.6
+GTM,Guatemala,Oil,19,983.4
+GTM,Guatemala,Solar,3,115.0
+GTM,Guatemala,Waste,2,5.9
+GTM,Guatemala,Wind,2,71.1
+GUF,French Guiana,Biomass,1,2.0
+GUF,French Guiana,Gas,2,92.0
+GUF,French Guiana,Hydro,1,113.6
+GUF,French Guiana,Oil,1,40.0
+GUF,French Guiana,Solar,1,5.0
+GUY,Guyana,Biomass,1,30.0
+GUY,Guyana,Oil,4,106.3
+HND,Honduras,Biomass,4,50.0
+HND,Honduras,Gas,1,39.2
+HND,Honduras,Geothermal,1,39.0
+HND,Honduras,Hydro,12,515.17
+HND,Honduras,Oil,5,788.6
+HND,Honduras,Solar,15,604.45
+HND,Honduras,Waste,1,2.45
+HND,Honduras,Wind,1,126.0
+HRV,Croatia,Coal,1,330.0
+HRV,Croatia,Gas,4,581.8
+HRV,Croatia,Hydro,17,1622.7
+HRV,Croatia,Oil,2,740.0
+HUN,Hungary,Coal,3,1194.0
+HUN,Hungary,Gas,8,2955.3
+HUN,Hungary,Nuclear,1,1886.8
+HUN,Hungary,Oil,1,170.0
+HUN,Hungary,Solar,5,84.6
+IDN,Indonesia,Coal,70,29333.0
+IDN,Indonesia,Gas,41,12810.0
+IDN,Indonesia,Geothermal,10,1342.0
+IDN,Indonesia,Hydro,41,4559.592
+IDN,Indonesia,Oil,16,706.826
+IND,India,Biomass,50,1003.26
+IND,India,Coal,253,204919.22
+IND,India,Gas,68,24947.506
+IND,India,Hydro,233,45561.47
+IND,India,Nuclear,9,8780.0
+IND,India,Oil,17,1680.84
+IND,India,Solar,851,25549.1
+IND,India,Wind,108,3647.15
+IRL,Ireland,Biomass,1,137.0
+IRL,Ireland,Coal,1,915.0
+IRL,Ireland,Gas,10,3692.5
+IRL,Ireland,Hydro,3,405.0
+IRL,Ireland,Oil,6,1145.6
+IRL,Ireland,Wind,38,1287.05
+IRN,Iran,Gas,60,38003.0
+IRN,Iran,Hydro,19,10857.5
+IRN,Iran,Nuclear,1,1000.0
+IRN,Iran,Oil,18,11310.6
+IRN,Iran,Solar,8,91.0
+IRN,Iran,Wind,1,100.0
+IRQ,Iraq,Gas,14,9546.6
+IRQ,Iraq,Hydro,8,2574.0
+IRQ,Iraq,Oil,6,6040.0
+ISL,Iceland,Geothermal,6,572.0
+ISL,Iceland,Hydro,14,1912.6
+ISR,Israel,Coal,2,4840.0
+ISR,Israel,Gas,18,9213.0
+ISR,Israel,Solar,37,570.8
+ISR,Israel,Wind,2,42.0
+ITA,Italy,Coal,9,9012.0
+ITA,Italy,Gas,57,38570.65
+ITA,Italy,Geothermal,33,857.0
+ITA,Italy,Hydro,58,13384.18
+ITA,Italy,Oil,11,8828.7
+ITA,Italy,Other,4,384.6
+ITA,Italy,Solar,223,1952.69
+ITA,Italy,Wind,1,105.24
+JAM,Jamaica,Gas,1,120.0
+JAM,Jamaica,Hydro,3,14.8
+JAM,Jamaica,Oil,4,599.0
+JAM,Jamaica,Solar,1,20.0
+JAM,Jamaica,Wind,1,38.7
+JOR,Jordan,Gas,7,3754.0
+JOR,Jordan,Oil,1,382.0
+JOR,Jordan,Solar,25,567.5
+JPN,Japan,Coal,51,41513.0
+JPN,Japan,Gas,29,53362.75
+JPN,Japan,Geothermal,14,536.3
+JPN,Japan,Hydro,55,27439.0
+JPN,Japan,Nuclear,16,42537.0
+JPN,Japan,Oil,26,44120.2
+JPN,Japan,Solar,324,5686.6
+JPN,Japan,Waste,1,21.0
+JPN,Japan,Wind,6,150.0
+KAZ,Kazakhstan,Coal,22,15868.0
+KAZ,Kazakhstan,Gas,2,400.0
+KAZ,Kazakhstan,Hydro,4,2090.0
+KAZ,Kazakhstan,Solar,5,270.0
+KEN,Kenya,Geothermal,6,754.0
+KEN,Kenya,Hydro,8,785.2
+KEN,Kenya,Oil,6,555.5
+KEN,Kenya,Solar,1,55.7
+KEN,Kenya,Wind,2,335.5
+KGZ,Kyrgyzstan,Coal,1,674.0
+KGZ,Kyrgyzstan,Hydro,6,2910.0
+KGZ,Kyrgyzstan,Oil,1,50.0
+KHM,Cambodia,Biomass,1,2.0
+KHM,Cambodia,Coal,2,505.0
+KHM,Cambodia,Hydro,5,909.0
+KHM,Cambodia,Oil,3,53.6
+KHM,Cambodia,Solar,3,22.8
+KHM,Cambodia,Waste,2,25.2
+KOR,South Korea,Biomass,2,108.0
+KOR,South Korea,Coal,18,33133.0
+KOR,South Korea,Gas,33,31552.9
+KOR,South Korea,Hydro,36,6063.06
+KOR,South Korea,Nuclear,6,23076.0
+KOR,South Korea,Oil,3,4655.0
+KOR,South Korea,Solar,17,160.5
+KOR,South Korea,Waste,4,69.12
+KOR,South Korea,Wave and Tidal,1,254.0
+KOR,South Korea,Wind,12,401.1
+KOS,Kosovo,Coal,2,1478.0
+KWT,Kuwait,Gas,8,17819.5
+KWT,Kuwait,Solar,1,10.0
+LAO,Laos,Coal,1,1878.0
+LAO,Laos,Hydro,19,3108.86
+LBN,Lebanon,Gas,2,940.0
+LBN,Lebanon,Oil,5,1130.3
+LBR,Liberia,Hydro,1,60.0
+LBR,Liberia,Oil,1,13.3
+LBY,Libya,Gas,9,5916.0
+LBY,Libya,Oil,3,315.0
+LCA,Saint Lucia,Solar,1,3.0
+LKA,Sri Lanka,Coal,1,900.0
+LKA,Sri Lanka,Hydro,21,1441.7
+LKA,Sri Lanka,Oil,9,1205.0
+LKA,Sri Lanka,Solar,3,44.4
+LKA,Sri Lanka,Wind,14,129.0
+LSO,Lesotho,Hydro,1,72.0
+LTU,Lithuania,Gas,4,2490.0
+LTU,Lithuania,Hydro,2,1000.8
+LUX,Luxembourg,Gas,1,385.0
+LUX,Luxembourg,Hydro,1,1296.0
+LVA,Latvia,Gas,2,1001.0
+LVA,Latvia,Hydro,3,1536.0
+MAR,Morocco,Coal,3,2835.0
+MAR,Morocco,Gas,3,1666.0
+MAR,Morocco,Hydro,18,1676.5
+MAR,Morocco,Oil,5,777.3
+MAR,Morocco,Solar,5,533.0
+MAR,Morocco,Wind,11,1209.76
+MDA,Moldova,Coal,1,2520.0
+MDA,Moldova,Gas,3,330.0
+MDA,Moldova,Hydro,2,64.0
+MDG,Madagascar,Coal,1,120.0
+MDG,Madagascar,Gas,2,29.57
+MDG,Madagascar,Hydro,5,112.65
+MDG,Madagascar,Oil,3,72.71
+MDG,Madagascar,Solar,1,25.0
+MEX,Mexico,Biomass,62,676.4
+MEX,Mexico,Coal,3,5378.4
+MEX,Mexico,Gas,61,25674.2
+MEX,Mexico,Geothermal,5,903.6
+MEX,Mexico,Hydro,73,12442.9
+MEX,Mexico,Nuclear,1,1510.0
+MEX,Mexico,Oil,23,11522.4
+MEX,Mexico,Solar,29,2671.2
+MEX,Mexico,Wind,20,1586.8
+MKD,Macedonia,Coal,2,800.0
+MKD,Macedonia,Hydro,10,562.6
+MLI,Mali,Hydro,4,311.5
+MMR,Myanmar,Coal,2,165.0
+MMR,Myanmar,Gas,12,1046.9
+MMR,Myanmar,Hydro,20,2725.2
+MMR,Myanmar,Solar,1,50.0
+MNE,Montenegro,Coal,1,218.5
+MNE,Montenegro,Hydro,2,667.0
+MNG,Mongolia,Coal,3,804.0
+MNG,Mongolia,Solar,4,50.0
+MNG,Mongolia,Wind,1,50.0
+MOZ,Mozambique,Hydro,3,2285.0
+MRT,Mauritania,Gas,1,120.0
+MRT,Mauritania,Oil,3,132.804
+MRT,Mauritania,Solar,2,33.0
+MRT,Mauritania,Wind,1,30.0
+MUS,Mauritius,Biomass,5,101.85
+MUS,Mauritius,Coal,4,224.7
+MUS,Mauritius,Hydro,3,51.383
+MUS,Mauritius,Oil,5,499.436
+MUS,Mauritius,Solar,6,111.9
+MWI,Malawi,Biomass,1,10.0
+MWI,Malawi,Gas,1,15.5
+MWI,Malawi,Hydro,3,343.6
+MYS,Malaysia,Biomass,1,12.0
+MYS,Malaysia,Coal,7,13004.0
+MYS,Malaysia,Gas,20,13330.0
+MYS,Malaysia,Hydro,9,1989.0
+MYS,Malaysia,Oil,4,178.0
+MYS,Malaysia,Solar,14,281.5
+NAM,Namibia,Coal,1,120.0
+NAM,Namibia,Hydro,1,240.0
+NAM,Namibia,Oil,3,59.9
+NAM,Namibia,Solar,8,82.6
+NER,Niger,Coal,1,37.6
+NER,Niger,Oil,5,122.6
+NER,Niger,Solar,1,7.0
+NGA,Nigeria,Gas,9,4350.0
+NGA,Nigeria,Hydro,3,1900.0
+NGA,Nigeria,Solar,1,10.0
+NIC,Nicaragua,Gas,1,65.0
+NIC,Nicaragua,Geothermal,2,159.0
+NIC,Nicaragua,Hydro,2,104.4
+NIC,Nicaragua,Oil,8,406.6
+NIC,Nicaragua,Solar,1,12.6
+NIC,Nicaragua,Waste,2,115.8
+NLD,Netherlands,Coal,5,5015.0
+NLD,Netherlands,Gas,12,9312.0
+NLD,Netherlands,Nuclear,1,485.0
+NLD,Netherlands,Solar,13,245.1
+NLD,Netherlands,Wind,40,1936.59
+NOR,Norway,Gas,5,1454.0
+NOR,Norway,Hydro,291,30474.0
+NOR,Norway,Wind,10,623.0
+NPL,Nepal,Hydro,12,557.95
+NPL,Nepal,Solar,2,30.0
+NZL,New Zealand,Coal,1,500.0
+NZL,New Zealand,Gas,3,507.0
+NZL,New Zealand,Geothermal,7,666.0
+NZL,New Zealand,Hydro,24,4388.0
+NZL,New Zealand,Oil,1,155.0
+NZL,New Zealand,Wind,7,458.55
+OMN,Oman,Gas,9,4872.0
+OMN,Oman,Solar,3,1138.8
+PAK,Pakistan,Coal,7,3108.0
+PAK,Pakistan,Gas,13,2853.0
+PAK,Pakistan,Hydro,13,7989.6
+PAK,Pakistan,Nuclear,2,1467.0
+PAK,Pakistan,Oil,14,4853.0
+PAK,Pakistan,Solar,6,678.4
+PAK,Pakistan,Wind,7,506.0
+PAN,Panama,Coal,1,120.0
+PAN,Panama,Gas,1,160.0
+PAN,Panama,Hydro,8,1062.9
+PAN,Panama,Oil,4,262.4
+PAN,Panama,Solar,3,27.9
+PER,Peru,Coal,1,132.0
+PER,Peru,Gas,9,4262.2
+PER,Peru,Hydro,14,2735.4
+PER,Peru,Solar,6,240.5
+PER,Peru,Wind,2,62.0
+PHL,Philippines,Biomass,2,23.3
+PHL,Philippines,Coal,23,8731.3
+PHL,Philippines,Gas,5,3411.0
+PHL,Philippines,Geothermal,9,1848.2
+PHL,Philippines,Hydro,17,3401.1
+PHL,Philippines,Oil,17,2056.1
+PHL,Philippines,Solar,48,1196.4
+PHL,Philippines,Wind,2,51.9
+PNG,Papua New Guinea,Gas,1,72.0
+PNG,Papua New Guinea,Geothermal,1,30.0
+PNG,Papua New Guinea,Hydro,6,165.0
+PNG,Papua New Guinea,Oil,7,139.9
+POL,Poland,Biomass,2,215.0
+POL,Poland,Coal,71,30959.0
+POL,Poland,Gas,14,1804.0
+POL,Poland,Hydro,32,2078.0
+POL,Poland,Oil,2,655.0
+POL,Poland,Solar,9,17.0
+POL,Poland,Wind,59,2174.0
+PRK,North Korea,Coal,16,5403.0
+PRK,North Korea,Hydro,15,3805.0
+PRT,Portugal,Biomass,19,452.9
+PRT,Portugal,Coal,2,1978.0
+PRT,Portugal,Gas,4,3829.0
+PRT,Portugal,Geothermal,2,28.8
+PRT,Portugal,Hydro,122,2760.45
+PRT,Portugal,Solar,72,621.584
+PRT,Portugal,Waste,24,131.8
+PRT,Portugal,Wind,224,4942.33
+PRY,Paraguay,Hydro,3,8760.0
+PSE,Palestine,Solar,1,7.6
+QAT,Qatar,Gas,12,10548.0
+ROU,Romania,Coal,10,5807.0
+ROU,Romania,Gas,8,3352.0
+ROU,Romania,Hydro,10,3332.0
+ROU,Romania,Nuclear,1,1298.0
+ROU,Romania,Solar,36,471.9
+ROU,Romania,Wind,3,386.0
+RUS,Russia,Biomass,3,580.0
+RUS,Russia,Coal,96,46072.22
+RUS,Russia,Gas,258,106722.62
+RUS,Russia,Geothermal,3,74.0
+RUS,Russia,Hydro,105,45591.44
+RUS,Russia,Nuclear,10,28168.0
+RUS,Russia,Oil,8,99.07
+RUS,Russia,Other,2,29.7
+RUS,Russia,Solar,57,840.7
+RUS,Russia,Wind,3,42.3
+RWA,Rwanda,Gas,1,26.0
+RWA,Rwanda,Hydro,6,127.6
+RWA,Rwanda,Oil,2,27.8
+RWA,Rwanda,Solar,1,8.5
+RWA,Rwanda,Waste,1,3.78
+SAU,Saudi Arabia,Gas,31,34502.12
+SAU,Saudi Arabia,Oil,53,49702.43
+SAU,Saudi Arabia,Solar,6,137.0
+SDN,Sudan,Biomass,2,126.0
+SDN,Sudan,Gas,1,319.0
+SDN,Sudan,Hydro,6,1540.01
+SDN,Sudan,Oil,10,813.1
+SEN,Senegal,Hydro,1,120.0
+SEN,Senegal,Oil,5,470.46
+SEN,Senegal,Solar,4,105.7
+SGP,Singapore,Gas,8,9552.0
+SGP,Singapore,Oil,3,3950.0
+SGP,Singapore,Waste,3,158.0
+SLE,Sierra Leone,Hydro,1,50.0
+SLE,Sierra Leone,Oil,2,76.0
+SLV,El Salvador,Geothermal,2,204.0
+SLV,El Salvador,Hydro,4,469.3
+SLV,El Salvador,Oil,2,475.2
+SLV,El Salvador,Solar,8,270.0
+SRB,Serbia,Coal,8,5568.0
+SRB,Serbia,Hydro,4,2390.0
+SUR,Suriname,Solar,1,5.0
+SVK,Slovakia,Coal,2,1398.0
+SVK,Slovakia,Gas,3,728.0
+SVK,Slovakia,Hydro,21,2320.86
+SVK,Slovakia,Nuclear,2,1760.0
+SVK,Slovakia,Solar,2,24.0
+SVN,Slovenia,Coal,3,1321.0
+SVN,Slovenia,Gas,1,297.0
+SVN,Slovenia,Hydro,3,422.0
+SVN,Slovenia,Nuclear,1,696.0
+SWE,Sweden,Biomass,8,876.7
+SWE,Sweden,Coal,1,80.0
+SWE,Sweden,Gas,3,1340.0
+SWE,Sweden,Hydro,142,12822.9
+SWE,Sweden,Nuclear,3,9762.0
+SWE,Sweden,Oil,1,840.0
+SWE,Sweden,Wind,10,697.1
+SWZ,Swaziland,Biomass,3,44.0
+SWZ,Swaziland,Hydro,3,50.8
+SYR,Syrian Arab Republic,Gas,8,2914.0
+SYR,Syrian Arab Republic,Hydro,3,1505.0
+SYR,Syrian Arab Republic,Oil,7,3547.0
+TGO,Togo,Gas,1,28.3
+TGO,Togo,Hydro,1,65.6
+TGO,Togo,Oil,1,101.214
+THA,Thailand,Biomass,5,88.6
+THA,Thailand,Coal,5,5260.0
+THA,Thailand,Gas,33,28959.0
+THA,Thailand,Hydro,10,3788.0
+THA,Thailand,Solar,141,1348.7
+THA,Thailand,Wind,2,210.0
+TJK,Tajikistan,Hydro,8,4686.4
+TJK,Tajikistan,Oil,2,610.0
+TKM,Turkmenistan,Gas,5,1179.0
+TKM,Turkmenistan,Oil,2,2275.0
+TTO,Trinidad and Tobago,Gas,4,1873.6
+TTO,Trinidad and Tobago,Oil,2,271.0
+TUN,Tunisia,Gas,19,4856.0
+TUN,Tunisia,Hydro,6,54.2
+TUN,Tunisia,Wind,2,142.0
+TUR,Turkey,Coal,24,17707.0
+TUR,Turkey,Gas,21,17491.0
+TUR,Turkey,Geothermal,11,480.0
+TUR,Turkey,Hydro,28,13839.0
+TUR,Turkey,Oil,3,842.6
+TUR,Turkey,Solar,68,694.6
+TUR,Turkey,Wind,8,390.5
+TWN,Taiwan,Coal,7,14190.0
+TWN,Taiwan,Gas,9,11673.0
+TWN,Taiwan,Hydro,9,3825.5
+TWN,Taiwan,Nuclear,3,5214.0
+TWN,Taiwan,Oil,1,2000.0
+TWN,Taiwan,Solar,3,114.3
+TWN,Taiwan,Wind,7,195.06
+TZA,Tanzania,Gas,4,333.5
+TZA,Tanzania,Hydro,6,561.0
+TZA,Tanzania,Oil,1,100.0
+UGA,Uganda,Biomass,1,12.0
+UGA,Uganda,Hydro,6,666.5
+UGA,Uganda,Oil,1,50.0
+UGA,Uganda,Solar,3,44.0
+UKR,Ukraine,Coal,21,26550.0
+UKR,Ukraine,Gas,2,1740.0
+UKR,Ukraine,Hydro,10,5729.0
+UKR,Ukraine,Nuclear,4,13835.0
+UKR,Ukraine,Solar,27,715.8
+URY,Uruguay,Biomass,10,412.7
+URY,Uruguay,Gas,3,265.72
+URY,Uruguay,Hydro,4,1538.0
+URY,Uruguay,Oil,4,385.74
+URY,Uruguay,Solar,13,225.01
+URY,Uruguay,Wind,39,1381.95
+USA,United States of America,Biomass,153,5123.2
+USA,United States of America,Coal,286,249149.1
+USA,United States of America,Cogeneration,34,1042.0
+USA,United States of America,Gas,1818,546435.8
+USA,United States of America,Geothermal,65,3889.2
+USA,United States of America,Hydro,1449,101656.9
+USA,United States of America,Nuclear,58,104233.1
+USA,United States of America,Oil,876,37143.4
+USA,United States of America,Other,16,572.4
+USA,United States of America,Petcoke,11,2361.6
+USA,United States of America,Solar,3283,37970.35
+USA,United States of America,Storage,104,815.6
+USA,United States of America,Waste,541,9768.5
+USA,United States of America,Wind,1139,104476.9
+UZB,Uzbekistan,Coal,2,2522.0
+UZB,Uzbekistan,Gas,6,8578.0
+UZB,Uzbekistan,Hydro,6,1140.0
+UZB,Uzbekistan,Oil,1,300.0
+UZB,Uzbekistan,Solar,1,100.0
+VEN,Venezuela,Gas,34,13430.0
+VEN,Venezuela,Hydro,9,17666.0
+VNM,Vietnam,Biomass,2,22.0
+VNM,Vietnam,Coal,24,14125.0
+VNM,Vietnam,Gas,9,7734.0
+VNM,Vietnam,Hydro,174,16750.09
+VNM,Vietnam,Oil,6,915.0
+VNM,Vietnam,Solar,16,1616.4
+VNM,Vietnam,Wind,5,188.0
+YEM,Yemen,Gas,1,400.0
+YEM,Yemen,Oil,6,645.0
+ZAF,South Africa,Biomass,2,13.6
+ZAF,South Africa,Coal,17,39794.0
+ZAF,South Africa,Gas,2,342.0
+ZAF,South Africa,Hydro,6,2019.57
+ZAF,South Africa,Nuclear,1,1800.0
+ZAF,South Africa,Oil,2,2067.0
+ZAF,South Africa,Solar,44,2313.04
+ZAF,South Africa,Waste,6,42.59
+ZAF,South Africa,Wind,24,2030.9
+ZMB,Zambia,Biomass,1,12.237
+ZMB,Zambia,Coal,1,300.0
+ZMB,Zambia,Hydro,5,2160.0
+ZMB,Zambia,Oil,7,169.6
+ZMB,Zambia,Solar,1,47.5
+ZWE,Zimbabwe,Coal,1,920.0
+ZWE,Zimbabwe,Hydro,1,750.0

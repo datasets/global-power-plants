@@ -1,0 +1,364 @@
+{
+  "name": "global-power-plants",
+  "title": "Global power plants",
+  "description": "About 35,000 power plants in 167 countries and territories, with location, fuel, capacity and generation, as of around 2019. Coal plants are 7% of the plants but 34% of the capacity; solar farms are 31% of the plants but 3% of the capacity.",
+  "keywords": [
+    "global power plant database",
+    "power plants by country",
+    "power stations map",
+    "coal plants",
+    "electricity generation capacity",
+    "wri power plants"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0. Cite: Global Energy Observatory, Google, KTH Royal Institute of Technology in Stockholm, Enipedia, World Resources Institute. 2021. Global Power Plant Database version 1.3.0. Accessed through https://datasets.wri.org/datasets/global-power-plant-database on 19 December 2026.",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "World Resources Institute, Global Power Plant Database v1.3.0 (GitHub repository, output_database)",
+      "path": "https://github.com/wri/global-power-plant-database"
+    },
+    {
+      "title": "WRI dataset page",
+      "path": "https://datasets.wri.org/dataset/globalpowerplantdatabase"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-19"
+  },
+  "status": "enriched",
+  "resources": [
+    {
+      "path": "data/capacity-by-country-fuel.csv",
+      "name": "capacity-by-country-fuel",
+      "title": "Power plants and capacity by country and primary fuel",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "country_code",
+          "primary_fuel"
+        ],
+        "fields": [
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 country code."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country name."
+          },
+          {
+            "name": "primary_fuel",
+            "type": "string",
+            "description": "Primary fuel."
+          },
+          {
+            "name": "plants",
+            "type": "integer",
+            "description": "Number of plants."
+          },
+          {
+            "name": "capacity_mw",
+            "type": "number",
+            "description": "Total capacity, megawatts.",
+            "unit": "MW"
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/global-power-plants.csv",
+      "name": "plants",
+      "title": "Power plants worldwide (one row per plant)",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "gppd_idnr"
+        ],
+        "fields": [
+          {
+            "name": "country",
+            "type": "string",
+            "description": "ISO 3166-1 alpha-3 country code."
+          },
+          {
+            "name": "country_long",
+            "type": "string",
+            "description": "Country name."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Plant name."
+          },
+          {
+            "name": "gppd_idnr",
+            "type": "string",
+            "description": "Plant identifier (Global Power Plant Database)."
+          },
+          {
+            "name": "capacity_mw",
+            "type": "number",
+            "description": "Electrical generating capacity, megawatts."
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "Latitude (WGS84)."
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "Longitude (WGS84)."
+          },
+          {
+            "name": "primary_fuel",
+            "type": "string",
+            "description": "Energy source with the largest share of the plant's generation, or the main fuel as named by the data source (Coal, Gas, Hydro, Solar, Wind, Nuclear, Oil, Biomass, ...)."
+          },
+          {
+            "name": "other_fuel1",
+            "type": "string",
+            "description": "Other energy source."
+          },
+          {
+            "name": "other_fuel2",
+            "type": "string",
+            "description": "Other energy source."
+          },
+          {
+            "name": "other_fuel3",
+            "type": "string",
+            "description": "Other energy source."
+          },
+          {
+            "name": "commissioning_year",
+            "type": "number",
+            "description": "Year of operation start (a capacity-weighted average where units started in different years)."
+          },
+          {
+            "name": "owner",
+            "type": "string",
+            "description": "Majority owner."
+          },
+          {
+            "name": "source",
+            "type": "string",
+            "description": "Organisation reporting the data."
+          },
+          {
+            "name": "url",
+            "type": "string",
+            "description": "Web document for the data."
+          },
+          {
+            "name": "geolocation_source",
+            "type": "string",
+            "description": "Source of the location."
+          },
+          {
+            "name": "wepp_id",
+            "type": "string",
+            "description": "Reference id in the Platts World Electric Power Plants database."
+          },
+          {
+            "name": "year_of_capacity_data",
+            "type": "number",
+            "description": "Year the capacity figure refers to."
+          },
+          {
+            "name": "generation_gwh_2013",
+            "type": "number",
+            "description": "Reported electricity generation in 2013, gigawatt-hours."
+          },
+          {
+            "name": "generation_gwh_2014",
+            "type": "number",
+            "description": "Reported electricity generation in 2014, gigawatt-hours."
+          },
+          {
+            "name": "generation_gwh_2015",
+            "type": "number",
+            "description": "Reported electricity generation in 2015, gigawatt-hours."
+          },
+          {
+            "name": "generation_gwh_2016",
+            "type": "number",
+            "description": "Reported electricity generation in 2016, gigawatt-hours."
+          },
+          {
+            "name": "generation_gwh_2017",
+            "type": "number",
+            "description": "Reported electricity generation in 2017, gigawatt-hours."
+          },
+          {
+            "name": "generation_gwh_2018",
+            "type": "number",
+            "description": "Reported electricity generation in 2018, gigawatt-hours."
+          },
+          {
+            "name": "generation_gwh_2019",
+            "type": "number",
+            "description": "Reported electricity generation in 2019, gigawatt-hours."
+          },
+          {
+            "name": "generation_data_source",
+            "type": "string",
+            "description": "Source of the reported generation figures."
+          },
+          {
+            "name": "estimated_generation_gwh_2013",
+            "type": "number",
+            "description": "Estimated electricity generation in 2013, gigawatt-hours."
+          },
+          {
+            "name": "estimated_generation_gwh_2014",
+            "type": "number",
+            "description": "Estimated electricity generation in 2014, gigawatt-hours."
+          },
+          {
+            "name": "estimated_generation_gwh_2015",
+            "type": "number",
+            "description": "Estimated electricity generation in 2015, gigawatt-hours."
+          },
+          {
+            "name": "estimated_generation_gwh_2016",
+            "type": "number",
+            "description": "Estimated electricity generation in 2016, gigawatt-hours."
+          },
+          {
+            "name": "estimated_generation_gwh_2017",
+            "type": "number",
+            "description": "Estimated electricity generation in 2017, gigawatt-hours."
+          },
+          {
+            "name": "estimated_generation_note_2013",
+            "type": "string",
+            "description": "Method used to estimate 2013 generation (WRI code)."
+          },
+          {
+            "name": "estimated_generation_note_2014",
+            "type": "string",
+            "description": "Method used to estimate 2014 generation (WRI code)."
+          },
+          {
+            "name": "estimated_generation_note_2015",
+            "type": "string",
+            "description": "Method used to estimate 2015 generation (WRI code)."
+          },
+          {
+            "name": "estimated_generation_note_2016",
+            "type": "string",
+            "description": "Method used to estimate 2016 generation (WRI code)."
+          },
+          {
+            "name": "estimated_generation_note_2017",
+            "type": "string",
+            "description": "Method used to estimate 2017 generation (WRI code)."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "capacity-by-fuel",
+      "title": "Coal plants are 7% of the world's power plants in the database but 34% of their capacity",
+      "description": "Generating capacity of the 34,936 plants in the Global Power Plant Database by primary fuel, gigawatts (data as of around 2019). Solar farms are the most numerous plants (31%) but hold 3% of the capacity.",
+      "resources": [
+        "capacity-by-country-fuel"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 380,
+        "transform": [
+          {
+            "calculate": "toNumber(datum.capacity_mw)",
+            "as": "mw"
+          },
+          {
+            "calculate": "toNumber(datum.plants)",
+            "as": "n"
+          },
+          {
+            "aggregate": [
+              {
+                "op": "sum",
+                "field": "mw",
+                "as": "mw_total"
+              },
+              {
+                "op": "sum",
+                "field": "n",
+                "as": "plants_total"
+              }
+            ],
+            "groupby": [
+              "primary_fuel"
+            ]
+          },
+          {
+            "calculate": "datum.mw_total / 1000",
+            "as": "gw"
+          }
+        ],
+        "mark": {
+          "type": "bar"
+        },
+        "encoding": {
+          "y": {
+            "field": "primary_fuel",
+            "type": "nominal",
+            "title": null,
+            "sort": {
+              "field": "gw",
+              "order": "descending"
+            }
+          },
+          "x": {
+            "field": "gw",
+            "type": "quantitative",
+            "title": "Generating capacity (gigawatts)"
+          },
+          "color": {
+            "condition": {
+              "test": "datum.primary_fuel === 'Coal'",
+              "value": "#111827"
+            },
+            "value": "#8b929d"
+          },
+          "tooltip": [
+            {
+              "field": "primary_fuel",
+              "title": "Fuel"
+            },
+            {
+              "field": "gw",
+              "title": "Gigawatts",
+              "type": "quantitative",
+              "format": ",.0f"
+            },
+            {
+              "field": "plants_total",
+              "title": "Plants",
+              "type": "quantitative",
+              "format": ","
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
