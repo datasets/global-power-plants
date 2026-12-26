@@ -3,13 +3,29 @@
 
   data/global-power-plants.csv          the database as published: one row per plant (34,936)
   data/capacity-by-country-fuel.csv     our summary: plants and capacity by country and primary fuel
-The plant table is copied unchanged apart from LF line endings and trimmed spaces. The build stops if the header changes, a plant id repeats, or a
+The plant table is copied unchanged apart from LF line endings and trimmed spaces, and names whose accents arrived garbled. The build stops if the header changes, a plant id repeats, or a
 capacity does not parse.
 """
-import collections, csv, pathlib
+import collections, csv, pathlib, re
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SRC = ROOT / "archive" / "global_power_plant_database.csv"
+
+
+TAIL = "".join(bytes([b]).decode("cp1252", "ignore") for b in range(0x80, 0xC0))
+GARBLED = re.compile(f"[ÂÃÅâá][{re.escape(TAIL)}]+")
+
+
+def ungarble(match):
+    try:
+        return match.group().encode("cp1252").decode("utf-8")
+    except (UnicodeEncodeError, UnicodeDecodeError):
+        return match.group()
+
+
+def repair(cell):
+    """Undo accents read in the wrong encoding ("SociÃ©tÃ©") and stray escaping ("l\\'E") in the source file."""
+    return GARBLED.sub(ungarble, cell.strip().replace("\\'", "'"))
 
 
 def fail(msg):
@@ -22,11 +38,11 @@ if list(rows[0])[:8] != ["country", "country_long", "name", "gppd_idnr", "capaci
 ids = [r["gppd_idnr"] for r in rows]
 if len(set(ids)) != len(ids):
     fail("repeated plant id")
-# Copied with LF line endings and surrounding spaces trimmed from cells; values otherwise unchanged.
+# LF line endings, spaces trimmed, garbled accents repaired; values otherwise unchanged.
 with open(SRC, encoding="utf-8", newline="") as fin, open(ROOT / "data" / "global-power-plants.csv", "w", newline="") as fout:
     w = csv.writer(fout, lineterminator="\n")
     for row in csv.reader(fin):
-        w.writerow([c.strip() for c in row])
+        w.writerow([repair(c) for c in row])
 agg = collections.defaultdict(lambda: {"plants": 0, "capacity_mw": 0.0})
 for r in rows:
     a = agg[(r["country"], r["country_long"], r["primary_fuel"])]

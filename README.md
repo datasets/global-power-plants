@@ -12,7 +12,7 @@ This is a frozen snapshot of the final release: WRI stopped updating the databas
 
 ### data/global-power-plants.csv
 
-The database as published by WRI (line endings and stray spaces tidied): one row per plant (34,936 rows), with country, name, identifier, capacity (MW), latitude and longitude, primary and other fuels, commissioning year, owner, data source and URL, reported annual generation (GWh) for 2013-2019 and WRI's estimates for 2013-2017.
+The database as published by WRI (line endings, stray spaces and garbled accents in names tidied): one row per plant (34,936 rows), with country, name, identifier, capacity (MW), latitude and longitude, primary and other fuels, commissioning year, owner, data source and URL, reported annual generation (GWh) for 2013-2019 and WRI's estimates for 2013-2017.
 
 ### data/capacity-by-country-fuel.csv
 
