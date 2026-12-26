@@ -25,7 +25,7 @@ def ungarble(match):
 
 def repair(cell):
     """Undo accents read in the wrong encoding ("SociÃ©tÃ©") and stray escaping ("l\\'E") in the source file."""
-    return GARBLED.sub(ungarble, cell.strip().replace("\\'", "'"))
+    return GARBLED.sub(ungarble, cell.strip().replace("\\'", "'").replace(" Â ", " "))
 
 
 def fail(msg):

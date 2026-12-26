@@ -22,6 +22,7 @@ Our summary: number of plants and total capacity by country and primary fuel (69
 
 - **Out of date.** The database was last updated in 2021; where a plant's capacity year is given it is mostly 2017-2019, and most plants give none. The rapid growth of solar and wind since then, and plant closures, are not reflected.
 - **Coverage is uneven.** Small plants, especially rooftop and small solar, are mostly missing, and coverage varies by country.
+- **Some German names have a letter missing.** For 85 solar plants in Germany the source file has lost the ä, ö, ü or ß in the plant's or owner's name and shows "�" instead ("Altd�bern"). We left these as they are.
 - **Estimated generation.** Many generation figures are WRI's model estimates (the estimated_ columns) rather than reported values.
 
 ## Source and licence
